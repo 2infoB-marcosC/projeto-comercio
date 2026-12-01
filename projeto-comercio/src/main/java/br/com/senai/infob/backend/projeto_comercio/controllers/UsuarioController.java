@@ -27,8 +27,8 @@ public class UsuarioController {
     public String login(@RequestParam String email, @RequestParam String senha) {
         boolean logou = usuarioService.login(email, senha);
         if (logou) {
-            return "Login feito com sucesso!";
+            return "Login falhado";
         }
-        return "Login falhado";
+        return "Login feito com sucesso!";
     }
 }
